@@ -33,7 +33,7 @@ export const HERO_CONTENT = {
  */
 export const LETTER_CONTENT = {
   title: 'Sepucuk Surat untuk Amanda',
-  dateLabel: '24 Desember 2026',
+  dateLabel: '25 Desember 2026',
   paragraphs: [
     'HBD My Love, maaf yaa ini agak jelek web nya kek kotak kotak, kotak kayak kamu. My Love udah 24 tahun tapi kecil gemess cayangg. Kamu jangan marahin aku terus, aku ga ngapa ngapain di marahin aku diem aja di marahin. Love U Amanda Casmi Cayang. Semoga kita ga LDR lagii...',
     'Semoga tahun barumu dipenuhi langkah kecil yang membahagiakan, keberanian untuk mencoba hal baru, dan ketenangan untuk menikmati setiap prosesnya.',
@@ -55,7 +55,7 @@ export const MEMORIES = [
     location: 'Kafe Sudut Kota',
     caption:
       'Obrolan ringan yang awalnya canggung perlahan berubah jadi cerita panjang sampai lupa waktu.',
-    imageUrl: 'https://picsum.photos/seed/amanda-memory-1/800/600',
+    imageUrl: assetUrl('images/WIN_20260401_19_19_39_Pro.jpg'),
     alt: 'Suasana hangat kafe tempat obrolan pertama dimulai',
   },
   {
@@ -65,7 +65,7 @@ export const MEMORIES = [
     location: 'Taman Kota',
     caption:
       'Kami berjalan tanpa tujuan sambil menikmati langit jingga dan membicarakan hal-hal kecil yang menyenangkan.',
-    imageUrl: 'https://picsum.photos/seed/amanda-memory-2/800/600',
+    imageUrl: assetUrl('images/WIN_20260401_19_19_50_Pro.jpg'),
     alt: 'Langit senja di atas taman kota',
   },
   {
@@ -75,7 +75,7 @@ export const MEMORIES = [
     location: 'Rumah',
     caption:
       'Lilin, kue sederhana, dan kejutan kecil yang berhasil membuat senyummu melebar seharian.',
-    imageUrl: 'https://picsum.photos/seed/amanda-memory-3/800/600',
+    imageUrl: assetUrl('images/WIN_20260401_19_23_17_Pro.jpg'),
     alt: 'Kue ulang tahun sederhana dengan lilin yang menyala',
   },
   {
@@ -85,7 +85,7 @@ export const MEMORIES = [
     location: 'Halte Bus',
     caption:
       'Hujan yang tak kunjung reda justru jadi alasan untuk tertawa dan berbagi satu payung.',
-    imageUrl: 'https://picsum.photos/seed/amanda-memory-4/800/600',
+    imageUrl: assetUrl('images/WIN_20260524_18_34_28_Pro.jpg'),
     alt: 'Suasana hujan di halte bus',
   },
   {
@@ -94,7 +94,7 @@ export const MEMORIES = [
     title: 'Membicarakan Mimpi',
     caption:
       'Malam yang tenang, secangkir minuman hangat, dan daftar impian yang ingin kita wujudkan bersama.',
-    imageUrl: 'https://picsum.photos/seed/amanda-memory-5/800/600',
+    imageUrl: assetUrl('images/WIN_20260524_18_35_05_Pro.jpg'),
     alt: 'Dua cangkir minuman hangat di meja kayu',
   },
 ]

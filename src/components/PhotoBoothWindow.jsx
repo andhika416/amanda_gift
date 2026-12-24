@@ -19,7 +19,7 @@ function drawDioramaFrame(context, frame, width, height, photos) {
   return new Promise((resolve) => {
     photos.forEach((photo, index) => {
       const image = new Image(); image.crossOrigin = 'anonymous'
-      image.onload = () => { const y = 122 + index * 246; context.drawImage(image, 62, y, width - 124, 218); loaded += 1; if (loaded === photos.length) { context.fillStyle = frame === 'arcade' ? '#f4d36e' : '#6a4741'; context.font = 'bold 18px monospace'; context.fillText('24 DECEMBER 2026  ·  WITH LOVE', width / 2, height - 45); resolve() } }
+      image.onload = () => { const y = 122 + index * 246; context.drawImage(image, 62, y, width - 124, 218); loaded += 1; if (loaded === photos.length) { context.fillStyle = frame === 'arcade' ? '#f4d36e' : '#6a4741'; context.font = 'bold 18px monospace'; context.fillText('25 DECEMBER 2026  ·  WITH LOVE', width / 2, height - 45); resolve() } }
       image.onerror = () => { loaded += 1; if (loaded === photos.length) resolve() }; image.src = photo.imageUrl
     })
   })

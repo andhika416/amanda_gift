@@ -23,7 +23,7 @@ export const ADVENTURE_META = {
  */
 export const GREETING_CARD = {
   badge: 'Kartu Ucapan',
-  kicker: 'Birthday Gift Edition · 24.12.2026',
+  kicker: 'Birthday Gift Edition · 25.12.2026',
   startLabel: 'Mulai Penjelajahan',
   continueLabel: 'Lanjutkan Penjelajahan',
   hint: 'Kartu ini adalah pembuka. Setelah ini, rumah dan kenangan menunggumu untuk dijelajahi.',

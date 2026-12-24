@@ -40,7 +40,7 @@ export default function WorldStage({ scene }) {
   }
   return <main className={`world-stage ${scene}`}>
     {scene === 'interior' ? <InteriorArt /> : <ExteriorArt />}
-    <div className="stage-location"><span className="status-dot" /> {scene === 'interior' ? 'Ruang Tamu · Amanda\'s Home' : 'Halaman Rumah · 24 Desember 2026'}</div>
+    <div className="stage-location"><span className="status-dot" /> {scene === 'interior' ? 'Ruang Tamu · Amanda\'s Home' : 'Halaman Rumah · 25 Desember 2026'}</div>
     <div className="stage-character" style={{ left: `${position.x}%`, top: `${position.y}%` }}><Girl direction={direction} moving={Boolean(target)} /></div>
     {scene === 'exterior' ? <>
       <button type="button" className="stage-hotspot door-hotspot" onClick={() => { walkTo(PATHS.exterior.door); setTimeout(() => goToScene('interior'), 650) }}><DoorOpen size={18} /> masuk rumah</button>
